@@ -1,4 +1,4 @@
-# MPS-ram
+# MPS ram &  GPU
  
 Fit more data into memory. Two free command-line tools:
  
