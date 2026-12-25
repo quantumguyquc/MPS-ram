@@ -1270,9 +1270,9 @@ for label, flips, burst in [("1 flipped bit", 1, 0), ("10 flipped bits", 10, 0),
         scores.append(good)
     print(f"| {label} | {scores[0]} of 20 | {scores[1]} of 20 |")
 ```
- Ai was used in the production 
-</details>
  
+</details>
+ AI was used in production
 ## License
  
 MIT License
