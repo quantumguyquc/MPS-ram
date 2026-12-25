@@ -23,7 +23,7 @@ git clone https://github.com/quantumguyquc/MPS-ram.git
 cd MPS-ram
 ```
  
-If the folder holds only this README, create the files under [Source code](#source-code) in it first.
+create the files under [Source code](#source-code) in it first.
  
 3. Create an environment and install numpy.
  
