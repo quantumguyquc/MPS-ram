@@ -2,7 +2,7 @@
 
 **Faster, shorter tensor-train compression for RAM, GPU, and local AI workflows.**
 
-**[Open the Live Website](https://ais-pre-grs2fj2suu5r55l3jyypny-552817172381.us-west1.run.app)** · **[GitHub Repository](https://github.com/quantumguyquc/MPS-ram)** · **[All Source Code](#source-code)**
+**[Open the Live Website](https://mps-ram-workbench.ai.studio/)** · **[GitHub Repository](https://github.com/quantumguyquc/MPS-ram)** · **[All Source Code](#source-code)**
 
 | At a glance | Value |
 |---|---|
