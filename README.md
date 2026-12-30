@@ -3,7 +3,7 @@
 **Faster, shorter tensor-train compression for RAM, GPU, and local AI workflows.**
 
 **[Open the Live Website](https://mps-ram-workbench.ai.studio/)** · **[GitHub Repository](https://github.com/quantumguyquc/MPS-ram)** · **[All Source Code](#source-code)**
-
+website updates first
 | At a glance | Value |
 |---|---|
 | `mps_ram.py` | **437 lines** (down from 451, −14 lines) |
